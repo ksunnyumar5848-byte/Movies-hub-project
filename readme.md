@@ -6,7 +6,7 @@
 
 ## 🌐 Live Demo
 
-👉 **Try it here:** `PASTE-YOUR-VERCEL-LINK-HERE`
+👉 **Try it here:** `https://movies-hub-project.vercel.app/`
 
 Deployed on **Vercel** ▲. No installation needed, just open the link and search! 🍿
 
