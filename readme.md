@@ -2,11 +2,12 @@
 
 ### 🚀 Search. Click. Discover.
 
-**MovieHub** is a sleek, responsive movie search website. Find your next favourite film and explore its story, cast and rating in just a click! ✨ Data comes from the [OMDb API](https://movies-hub-project.vercel.app/).
+**MovieHub** is a sleek, responsive movie search website. Find your next favourite film and explore its story, cast and rating in just a click! ✨ Data comes from the [OMDb API]().
 
 ## 🌐 Live Demo
 
-👉 **Try it here:** `https://movies-hub-project.vercel.app/`
+👉 **Try it here:**👉 **[Open MovieHub Live](https://movies-hub-project.vercel.app/)** 🚀
+`
 
 Deployed on **Vercel** ▲. No installation needed, just open the link and search! 🍿
 
