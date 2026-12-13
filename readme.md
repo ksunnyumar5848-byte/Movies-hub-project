@@ -2,7 +2,13 @@
 
 ### 🚀 Search. Click. Discover.
 
-**MovieHub** is a sleek, responsive movie search website. Find your next favourite film and explore its story, cast and rating in just a click! ✨ Data comes from the [OMDb API](https://www.omdbapi.com/).
+**MovieHub** is a sleek, responsive movie search website. Find your next favourite film and explore its story, cast and rating in just a click! ✨ Data comes from the [OMDb API](https://movies-hub-project.vercel.app/).
+
+## 🌐 Live Demo
+
+👉 **Try it here:** `PASTE-YOUR-VERCEL-LINK-HERE`
+
+Deployed on **Vercel** ▲. No installation needed, just open the link and search! 🍿
 
 ## ✨ Features
 
@@ -41,10 +47,19 @@
 
 ## 🚀 Run Locally
 
-1. Download or clone the project.
-2. Open `index.html` in a browser.
+1. Clone or download the project.
+2. Open the project folder in VS Code.
+3. Open `index.html` in a browser, or right-click it and choose **Open with Live Server** (needs the Live Server extension).
 
 An internet connection is required. To use your own API key, get one from OMDb and replace the `apikey` value in both JavaScript files.
+
+## ▲ Deploy on Vercel
+
+1. Push the project to GitHub.
+2. Sign in to Vercel and choose **Add New → Project**.
+3. Import the repository.
+4. Keep the framework preset as **Other**. No build command is needed.
+5. Click **Deploy** and copy your live link. 🎉
 
 ## 🔮 Future Improvements
 
